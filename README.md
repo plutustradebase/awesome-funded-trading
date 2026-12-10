@@ -28,6 +28,7 @@
 - [PTB Risk Calculator](https://plutustradebase.github.io/ptb-risk-calculator/) — position size & drawdown buffer, web, free.
 - [PTB Risk Guard (MT5 EA)](https://github.com/plutustradebase/ptb-mt5-risk-guard) — enforces max risk per trade and drawdown floors.
 - [PTB Prop Rules (TradingView)](https://github.com/plutustradebase/ptb-tradingview-prop-rules) — target and drawdown levels on the chart.
+- [MT5 Backtest ECN Auditor](https://github.com/AIPID72/mt5-backtest-ecn-auditor) - Open-source Python CLI that recalculates $7-$8/lot ECN commission drag, breakeven cost per lot, Martingale lot ratios, and Ex-Top-5 sensitivity on MT5 HTML backtests.
 
 ## Guides
 - [What is a funded trading account](https://github.com/plutustradebase/plutus-trade-base/blob/main/guides/what-is-a-funded-trading-account.md)
